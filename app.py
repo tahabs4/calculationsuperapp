@@ -21,7 +21,7 @@ transformations = standard_transformations + (
 
 app = Flask(__name__)
 
-os.makedirs("javascript/static", exist_ok=True)
+os.makedirs("static", exist_ok=True)
 
 
 # حذف تصاویر پس از مدت مشخص
