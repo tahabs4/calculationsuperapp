@@ -198,7 +198,7 @@ def u4():
 
         client = OpenAI(
             base_url="https://openrouter.ai/api/v1",
-            api_key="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"
+            api_key=os.getenv("OPENROUTER_API_KEY")
         )
 
         completion = client.chat.completions.create(
